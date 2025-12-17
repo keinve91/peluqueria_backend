@@ -7,9 +7,12 @@
 		"cf-typegen": "wrangler types --env-interface CloudflareBindings"
 	},
 	"dependencies": {
-		"hono": "^4.11.1"
+		"hono": "^4.11.1",
+		"jsonwebtoken": "^9.0.3",
+		"mongodb": "^7.0.0"
 	},
 	"devDependencies": {
+		"@types/jsonwebtoken": "^9.0.10",
 		"wrangler": "^4.55.0"
 	}
 }
